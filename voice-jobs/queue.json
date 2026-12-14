@@ -1,18 +1,4 @@
 {
   "note": "Voice jobs for the Colab Chatterbox worker (promo-reels). Remove a job once its zip has arrived.",
-  "jobs": [
-    {
-      "id": "2026-12-14-stickman-story",
-      "takes": 3,
-      "lines": [
-        {"name": "line1", "text": "Three friends, one bomb. Don't say your word!", "exaggeration": 0.8, "cfg": 0.4},
-        {"name": "line2", "text": "Light it... and RUN!", "exaggeration": 1.0, "cfg": 0.3},
-        {"name": "line3", "text": "Too late. He said it!", "exaggeration": 0.9, "cfg": 0.4},
-        {"name": "line4", "text": "Everyone sees your word... except you.", "exaggeration": 0.7, "cfg": 0.4},
-        {"name": "line5", "text": "Trick your friends into saying theirs!", "exaggeration": 0.8, "cfg": 0.4},
-        {"name": "line6", "text": "Say it?... BOOM!", "exaggeration": 1.2, "cfg": 0.3},
-        {"name": "line7", "text": "Mouthh-bomb! Free to play with friends!", "exaggeration": 0.9, "cfg": 0.4}
-      ]
-    }
-  ]
+  "jobs": []
 }
