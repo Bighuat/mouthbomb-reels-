@@ -1,4 +1,12 @@
 {
   "note": "Voice jobs for the Colab Chatterbox worker (promo-reels). Remove a job once its zip has arrived.",
-  "jobs": []
+  "jobs": [
+    {
+      "id": "test-github-return",
+      "takes": 1,
+      "lines": [
+        {"name": "line6", "text": "Say it?... BOOM!", "exaggeration": 1.2, "cfg": 0.3}
+      ]
+    }
+  ]
 }
