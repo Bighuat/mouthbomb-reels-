@@ -5,7 +5,48 @@
       "id": "test-github-return",
       "takes": 1,
       "lines": [
-        {"name": "line6", "text": "Say it?... BOOM!", "exaggeration": 1.2, "cfg": 0.3}
+        {
+          "name": "line6",
+          "text": "Say it?... BOOM!",
+          "exaggeration": 1.2,
+          "cfg": 0.3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-first-date",
+      "takes": 3,
+      "lines": [
+        {
+          "name": "line1",
+          "text": "Your first date. One secret word... and a bomb in your mouth.",
+          "exaggeration": 0.8,
+          "cfg": 0.4
+        },
+        {
+          "name": "line2",
+          "text": "Everyone can see your word... except you.",
+          "exaggeration": 0.7,
+          "cfg": 0.4
+        },
+        {
+          "name": "line3",
+          "text": "BOOM!",
+          "exaggeration": 1.2,
+          "cfg": 0.3
+        },
+        {
+          "name": "line4",
+          "text": "Trick your friends into saying their word.",
+          "exaggeration": 0.8,
+          "cfg": 0.4
+        },
+        {
+          "name": "line5",
+          "text": "Mouthh-bomb! Free to play with friends!",
+          "exaggeration": 0.9,
+          "cfg": 0.4
+        }
       ]
     }
   ]
